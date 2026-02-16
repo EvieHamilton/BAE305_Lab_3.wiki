@@ -13,11 +13,30 @@ The goal of this lab is to
 
 # Methods
 
-Task: Measure and verify the resistance of various resistors
+Task: Learn soldering techniques by building simple soldered circuit
 
 Assembly: 
 
 Tests: 
+
+Task: Verifying Kirchhoff's Current Law
+
+Assembly: 
+
+Tests: 
+
+Task: Verifying Kirchhoff's Voltage Law
+
+Assembly: 
+
+Tests: 
+
+Task: Verify Thevenin and Norton Theorems 
+
+Assembly: 
+
+Tests: 
+
 
 # Results
 
@@ -73,7 +92,7 @@ Yes. Kirchhoff's Current Law tells us that the sum of currents going into a node
 
 Discussion Question 2: Compare the measured values and the calculated values. Are these in agreement with Kirchhoff’s Voltage Law?
 
-Our measured values and calculated values in Table 4 were pretty much the same. They are also in agreement with Kirchhoff's Voltage Law. Kirchhoff's Voltage Law states that the sum of all voltages in a closed loop circuit equal zero. Therefore, the voltage drops across the resistors should equal the voltage of the source, which is 12V. Looking at the circuit, we see that R<sub>1</sub> is in series with the rest of the resistors. For resistors in series, the voltage is split among the resistors. Using Ohm's law, we get that the voltage drop across R<sub>1</sub> = (1.78mA)(4.7kΩ) = 8.366V. This is fairly close to our measured voltage drop of 8.5 V. Also, resistors in parallel share the same voltage drop. To find the remaining voltage drop of the resistors in parallel, we can take the voltage source (12V) minus the voltage drop across R<sub>1</sub> (8.5V) which gives us 3.5V. This is the voltage we got across the remaining resistors in parallel. Checking KVL, we get that 12V = 8.5V + 3.5V, which is true. 
+Our measured values and calculated values in Table 4 were pretty much the same. They are also in agreement with Kirchhoff's Voltage Law. Kirchhoff's Voltage Law states that the sum of all voltages in a closed loop circuit equal zero. Therefore, the voltage drops across the resistors should equal the voltage of the source, which is 12V. Looking at the circuit, we see that R<sub>1</sub> is in series with the rest of the resistors. For resistors in series, the voltage is split among the resistors. Using Ohm's law and the current from Table 3, we get that the voltage drop across R<sub>1</sub> = (1.78mA)(4.7kΩ) = 8.366V. This is fairly close to our measured voltage drop of 8.5 V. Also, resistors in parallel share the same voltage drop. To find the remaining voltage drop of the resistors in parallel, we can take the voltage source (12V) minus the voltage drop across R<sub>1</sub> (8.5V) which gives us 3.5V. This is the voltage we got across the remaining resistors in parallel. Checking KVL, we get that 12V = 8.5V + 3.5V, which is true. 
 
 Discussion Question 3: Calculate the power delivered by the power supply and the power dissipated by every resistor. Is the power delivered by the power supply equal to the total power dissipated? 
 
@@ -81,9 +100,14 @@ The equation for power is current*voltage. We can use the currents we measured f
 
 Discussion Question 4: Using circuit analysis, calculate R<sub>TH</sub>, I<sub>N</sub>, and V<sub>TH</sub>, and compare them with the measured values. Are the calculated values in agreement with the measured values?
 
+<img width="1640" height="920" alt="image" src="https://github.com/user-attachments/assets/c6f3c4e4-f6d4-47e1-ade8-9146d9e5631d" />
+<img width="1616" height="765" alt="image" src="https://github.com/user-attachments/assets/fd118370-aee1-4f7c-9603-c6646077f359" />
+<img width="1592" height="348" alt="image" src="https://github.com/user-attachments/assets/43c6e0fe-efca-4971-8c6b-506e49598ef6" />
 
+Comparing these answers with the values we got in Table 5, we got the same V<sub>TH</sub> and I<sub>N</sub>, but I think we measured and calculated the wrong values of R<sub>TH</sub> in lab. 
 
 # Conclusion
 
+The most important take aways from this lab are 
 
 
