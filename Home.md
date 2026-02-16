@@ -73,11 +73,15 @@ Yes. Kirchhoff's Current Law tells us that the sum of currents going into a node
 
 Discussion Question 2: Compare the measured values and the calculated values. Are these in agreement with Kirchhoff’s Voltage Law?
 
+Our measured values and calculated values in Table 4 were pretty much the same. They are also in agreement with Kirchhoff's Voltage Law. Kirchhoff's Voltage Law states that the sum of all voltages in a closed loop circuit equal zero. Therefore, the voltage drops across the resistors should equal the voltage of the source, which is 12V. Looking at the circuit, we see that R<sub>1</sub> is in series with the rest of the resistors. For resistors in series, the voltage is split among the resistors. Using Ohm's law, we get that the voltage drop across R<sub>1</sub> = (1.78mA)(4.7kΩ) = 8.366V. This is fairly close to our measured voltage drop of 8.5 V. Also, resistors in parallel share the same voltage drop. To find the remaining voltage drop of the resistors in parallel, we can take the voltage source (12V) minus the voltage drop across R<sub>1</sub> (8.5V) which gives us 3.5V. This is the voltage we got across the remaining resistors in parallel. Checking KVL, we get that 12V = 8.5V + 3.5V, which is true. 
+
+Discussion Question 3: Calculate the power delivered by the power supply and the power dissipated by every resistor. Is the power delivered by the power supply equal to the total power dissipated? 
+
+The equation for power is current*voltage. We can use the currents we measured from Table 3 and the voltages we measured from Table 4. The power delivered by the power supply is (1.78mA)(12V) = 21.36mW. The power dissipated by R<sub>1</sub> is (1.78mA)(8.5V) = 15.13mW. The power dissipated by R<sub>2/3</sub> is (0.17mA)(3.504V) = 0.595mW. The power dissipated by R<sub>4</sub> is (0.01mA)(3.506V) = 0.035mW. The power dissipated by R<sub>5</sub>/R<sub>L</sub> is (1.7mA)(3.505V) = 5.95mW. Adding up the power dissipated we get 21.7mW which is close to the 21.36mW delivered by the power supply. 
+
+Discussion Question 4: Using circuit analysis, calculate R<sub>TH</sub>, I<sub>N</sub>, and V<sub>TH</sub>, and compare them with the measured values. Are the calculated values in agreement with the measured values?
 
 
-Discussion Question 3:
-
-Discussion Question 4:
 
 # Conclusion
 
