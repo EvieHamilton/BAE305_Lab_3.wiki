@@ -6,10 +6,21 @@ Submitted February 16th, 2026
 
 # Introduction
 
-The goal of this lab is to 
+The goal of this lab is to compare known circuits equations to real world examples of circuits. Evaluated equations were Kirchoff's Current Law, Kirchoff's Voltage Law, and Ohm's Law. We set up circuits 
 
 # Materials
 
+A digital multimeter
+
+A DC power supply
+
+A soldering station
+
+A small piece of solder
+
+Solder protoboard
+
+Multiple resistors: 1 kΩ, 2.2 kΩ, 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ
 
 # Methods
 
