@@ -139,15 +139,15 @@ Discussion Question 4: Using circuit analysis, calculate R<sub>TH</sub>, I<sub>N
 
 <img width="1640" height="920" alt="image" src="https://github.com/user-attachments/assets/c6f3c4e4-f6d4-47e1-ade8-9146d9e5631d" />
 
-_Figure 7. Using the DMM to measure the equivalent resistance in the passive circuit_
+_Figure 7. Calculations for the Thevenin Voltage_
 
 <img width="1616" height="765" alt="image" src="https://github.com/user-attachments/assets/fd118370-aee1-4f7c-9603-c6646077f359" />
 
-_Figure 8. Using the DMM to measure the equivalent resistance in the passive circuit_
+_Figure 8. Calculations for the Thevenin Voltage_
 
 <img width="1592" height="348" alt="image" src="https://github.com/user-attachments/assets/43c6e0fe-efca-4971-8c6b-506e49598ef6" />
 
-_Figure 9. Using the DMM to measure the equivalent resistance in the passive circuit_
+_Figure 9. Calculations for the Norton Current_
 
 Comparing these answers with the values we got in Table 5, we got the same V<sub>TH</sub> and I<sub>N</sub>, but I think we measured and calculated the wrong values of R<sub>TH</sub> in lab. 
 
