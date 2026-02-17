@@ -42,7 +42,7 @@ Tests: Before soldering the circuit to the protoboard, we made sure the circuit 
 
 Task: Verifying Kirchhoff's Current Law
 
-Assembly: We used the DMM to verify the resistor values. Then, we used a regular prototyping breadboard to create the circuit depicted in the lab report. We then connected the circuit to the power supply, with the voltage set to 12V.
+Assembly: We used the DMM to verify the resistor values. Then, we used a regular prototyping breadboard to create the circuit depicted in the lab report after verifying each resistor's resistance values. We then connected the circuit to the power supply, with the voltage set to 12V.
 
 ![IMG_3](https://github.com/user-attachments/assets/a89e5bfd-0509-40b6-a1a1-2cc2e6af74fb)
 
