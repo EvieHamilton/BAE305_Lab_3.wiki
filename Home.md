@@ -32,11 +32,11 @@ Assembly:
 
 _Figure 1. Caption goes here_
 
-![IMG_5](https://github.com/user-attachments/assets/fec64da6-a210-4052-b2db-ad8acefc919a)
+![IMG_2](https://github.com/user-attachments/assets/fec64da6-a210-4052-b2db-ad8acefc919a)
 
 _Figure 2. Caption goes here_
 
-![IMG_6](https://github.com/user-attachments/assets/a89e5bfd-0509-40b6-a1a1-2cc2e6af74fb)
+![IMG_3](https://github.com/user-attachments/assets/a89e5bfd-0509-40b6-a1a1-2cc2e6af74fb)
 
 _Figure 3. Caption goes here_
 
@@ -46,17 +46,17 @@ Task: Verifying Kirchhoff's Current Law
 
 Assembly: 
 
-![IMG_2](https://github.com/user-attachments/assets/da92b149-afa5-4706-b28d-f86818750b62)
-
-_Figure 2. Caption goes here_
-
-![IMG_3](https://github.com/user-attachments/assets/6e12440c-72ae-44d5-aa67-650db905ffe1)
-
-_Figure 3. Caption goes here_
-
-![IMG_4](https://github.com/user-attachments/assets/df60afa1-f188-4e5b-8876-31d3dabba20d)
+![IMG_4](https://github.com/user-attachments/assets/da92b149-afa5-4706-b28d-f86818750b62)
 
 _Figure 4. Caption goes here_
+
+![IMG_5](https://github.com/user-attachments/assets/6e12440c-72ae-44d5-aa67-650db905ffe1)
+
+_Figure 5. Caption goes here_
+
+![IMG_6](https://github.com/user-attachments/assets/df60afa1-f188-4e5b-8876-31d3dabba20d)
+
+_Figure 6. Caption goes here_
 
 Tests: 
 
