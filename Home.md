@@ -6,7 +6,7 @@ Submitted February 16th, 2026
 
 # Introduction
 
-The goal of this lab is to
+The goal of this lab is to 
 
 # Materials
 
