@@ -30,11 +30,11 @@ Assembly: We first put together the circuit, then once we checked its validity, 
 
 ![IMG_1](https://github.com/user-attachments/assets/c5381902-4d1b-48f4-9cbb-fea6459e9180)
 
-_Figure 1. Caption goes here_
+_Figure 1. Evie soldering the resistors to the solder protoboard_
 
 ![IMG_2](https://github.com/user-attachments/assets/fec64da6-a210-4052-b2db-ad8acefc919a)
 
-_Figure 2. Caption goes here_
+_Figure 2. Completed protoboard after soldering each component of the series circuit_
 
 Tests: 
 
