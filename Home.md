@@ -30,13 +30,26 @@ Assembly:
 
 ![IMG_1](https://github.com/user-attachments/assets/c5381902-4d1b-48f4-9cbb-fea6459e9180)
 
-_Figure 1._
+_Figure 1. Caption goes here_
 
 Tests: 
 
 Task: Verifying Kirchhoff's Current Law
 
 Assembly: 
+
+![IMG_2](https://github.com/user-attachments/assets/da92b149-afa5-4706-b28d-f86818750b62)
+
+_Figure 2. Caption goes here_
+
+![IMG_3](https://github.com/user-attachments/assets/6e12440c-72ae-44d5-aa67-650db905ffe1)
+
+_Figure 3. Caption goes here_
+
+![IMG_4](https://github.com/user-attachments/assets/df60afa1-f188-4e5b-8876-31d3dabba20d)
+
+_Figure 4. Caption goes here_
+
 
 Tests: 
 
