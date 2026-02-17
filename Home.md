@@ -26,7 +26,7 @@ Multiple resistors: 1 kΩ, 2.2 kΩ, 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ
 
 Task: Learn soldering techniques by building simple soldered circuit
 
-Assembly:
+Assembly: We first put together the circuit, then once we checked its validity, we took turns using the soldering each component to the breadboard. We wore the proper PPE and made sure to be cautious as to not burn ourselves or any other materials.
 
 ![IMG_1](https://github.com/user-attachments/assets/c5381902-4d1b-48f4-9cbb-fea6459e9180)
 
