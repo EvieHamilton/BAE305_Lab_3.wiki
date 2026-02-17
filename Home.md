@@ -36,15 +36,15 @@ _Figure 1. Caption goes here_
 
 _Figure 2. Caption goes here_
 
-![IMG_3](https://github.com/user-attachments/assets/a89e5bfd-0509-40b6-a1a1-2cc2e6af74fb)
-
-_Figure 3. Caption goes here_
-
 Tests: 
 
 Task: Verifying Kirchhoff's Current Law
 
-Assembly: 
+Assembly:
+
+![IMG_3](https://github.com/user-attachments/assets/a89e5bfd-0509-40b6-a1a1-2cc2e6af74fb)
+
+_Figure 3. Caption goes here_
 
 ![IMG_4](https://github.com/user-attachments/assets/da92b149-afa5-4706-b28d-f86818750b62)
 
