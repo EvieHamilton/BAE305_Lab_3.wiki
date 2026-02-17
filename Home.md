@@ -29,6 +29,7 @@ Task: Learn soldering techniques by building simple soldered circuit
 Assembly:
 
 ![IMG_1](https://github.com/user-attachments/assets/c5381902-4d1b-48f4-9cbb-fea6459e9180)
+_Figure 1._
 
 Tests: 
 
