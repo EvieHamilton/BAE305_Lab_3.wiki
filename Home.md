@@ -6,7 +6,7 @@ Submitted February 16th, 2026
 
 # Introduction
 
-The goal of this lab is to compare known circuits equations to real world examples of circuits. Evaluated equations were Kirchoff's Current Law, Kirchoff's Voltage Law, and Ohm's Law. We set up circuits 
+The goal of this lab is to compare known circuits equations to real world circuit examples to test each equation's validity. Evaluated equations were Kirchoff's Current Law, Kirchoff's Voltage Law, and Ohm's Law. We first soldered a series circuit on a solder protoboard. Then, we connected the circuit to a voltage source and measured the voltage drop across each resistor and measured the current in the circuit. Next, we built a parallel circuit on a regular breadboard. We once again measured the voltage drop across each resistor and the current in the circuit. Throughout the lab, we verified whether or not our measured values were in agreement with calculations for values from using the laws stated above (KCL and KVL). Finally, we removed one of the resistors and used the new circuit to allow us to measure the Thevenin Voltage, the Norton Current, and the equivalent resistance. We then compared these measured these values to values we calculated using Ohm's Law.
 
 # Materials
 
