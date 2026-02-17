@@ -153,4 +153,4 @@ Comparing these answers with the values we got in Table 5, we got the same V<sub
 
 # Conclusion
 
-The most important take aways from this lab are how to do basic soldering, measuring elements in a circuit and applying Kirchhoff's Current Law and Kirchhoff's Voltage Law, and applying Thevenin, Norton, and superposition theorems. Although there were slight differences in our measurements compared to the theoretical values found in the laws and theorems, the differences were not that great, so we assumed that our measurements proved that all laws and theorems we tested to hold true. 
+The most important take aways from this lab are how to do basic soldering, measuring elements in a circuit and applying Kirchhoff's Current Law and Kirchhoff's Voltage Law, and applying Thevenin, Norton, and superposition theorems. Although there were slight differences in our measurements compared to the theoretical values found using the laws and theorems, the differences were not that great, so we assumed that our measurements proved that all laws and theorems we tested to hold true. 
