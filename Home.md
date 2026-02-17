@@ -36,7 +36,7 @@ _Figure 1. Protoboard prior to soldering each component of the series circuit_
 
 _Figure 2. Evie soldering the resistors to the solder protoboard_
 
-Tests: 
+Tests: Before soldering the circuit to the protoboard, we made sure the circuit was correct. This helped us avoid any irreversible mistakes with the soldering kit.
 
 Task: Verifying Kirchhoff's Current Law
 
@@ -45,6 +45,12 @@ Assembly:
 ![IMG_3](https://github.com/user-attachments/assets/a89e5bfd-0509-40b6-a1a1-2cc2e6af74fb)
 
 _Figure 3. Caption goes here_
+
+Tests:
+
+Task: Verifying Kirchhoff's Voltage Law
+
+Assembly:
 
 ![IMG_4](https://github.com/user-attachments/assets/da92b149-afa5-4706-b28d-f86818750b62)
 
@@ -56,13 +62,7 @@ _Figure 5. Caption goes here_
 
 ![IMG_6](https://github.com/user-attachments/assets/df60afa1-f188-4e5b-8876-31d3dabba20d)
 
-_Figure 6. Caption goes here_
-
-Tests: 
-
-Task: Verifying Kirchhoff's Voltage Law
-
-Assembly: 
+_Figure 6. Caption goes here_ 
 
 Tests: 
 
