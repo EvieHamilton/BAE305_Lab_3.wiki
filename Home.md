@@ -143,7 +143,7 @@ _Figure 7. Calculations for the Thevenin Voltage_
 
 <img width="1616" height="765" alt="image" src="https://github.com/user-attachments/assets/fd118370-aee1-4f7c-9603-c6646077f359" />
 
-_Figure 8. Calculations for the Thevenin Voltage_
+_Figure 8. Calculations for the Thevenin Resistance_
 
 <img width="1592" height="348" alt="image" src="https://github.com/user-attachments/assets/43c6e0fe-efca-4971-8c6b-506e49598ef6" />
 
@@ -154,5 +154,3 @@ Comparing these answers with the values we got in Table 5, we got the same V<sub
 # Conclusion
 
 The most important take aways from this lab are how to do basic soldering, measuring elements in a circuit and applying Kirchhoff's Current Law and Kirchhoff's Voltage Law, and applying Thevenin, Norton, and superposition theorems. Although there were slight differences in our measurements compared to the theoretical values found in the laws and theorems, the differences were not that great, so we assumed that our measurements proved that all laws and theorems we tested to hold true. 
-
-
