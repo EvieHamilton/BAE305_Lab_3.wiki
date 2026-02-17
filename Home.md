@@ -28,13 +28,13 @@ Task: Learn soldering techniques by building simple soldered circuit
 
 Assembly: We first put together the circuit, then once we checked its validity, we took turns using the soldering each component to the breadboard. We wore the proper PPE and made sure to be cautious as to not burn ourselves or any other materials.
 
-![IMG_1](https://github.com/user-attachments/assets/c5381902-4d1b-48f4-9cbb-fea6459e9180)
+![IMG_1](https://github.com/user-attachments/assets/fec64da6-a210-4052-b2db-ad8acefc919a)
 
-_Figure 1. Evie soldering the resistors to the solder protoboard_
+_Figure 1. Protoboard prior to soldering each component of the series circuit_
 
-![IMG_2](https://github.com/user-attachments/assets/fec64da6-a210-4052-b2db-ad8acefc919a)
+![IMG_2](https://github.com/user-attachments/assets/c5381902-4d1b-48f4-9cbb-fea6459e9180)
 
-_Figure 2. Completed protoboard after soldering each component of the series circuit_
+_Figure 2. Evie soldering the resistors to the solder protoboard_
 
 Tests: 
 
