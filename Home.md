@@ -54,7 +54,7 @@ _Figure 4. Setting the voltage value to 12V_
 
 ![IMG_5](https://github.com/user-attachments/assets/df60afa1-f188-4e5b-8876-31d3dabba20d)
 
-_Figure 5. Caption goes here_ 
+_Figure 5. Using the DMM to measure the current values across each resistor_ 
 
 Tests: We measured and recorded the currents through all of the resistors in the circuit. We then compared it to the expected values gained from using Kirchoff's Current Law.
 
