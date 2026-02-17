@@ -26,7 +26,9 @@ Multiple resistors: 1 kΩ, 2.2 kΩ, 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ
 
 Task: Learn soldering techniques by building simple soldered circuit
 
-Assembly: 
+Assembly:
+
+![unnamed](https://github.com/user-attachments/assets/c5381902-4d1b-48f4-9cbb-fea6459e9180)
 
 Tests: 
 
