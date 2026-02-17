@@ -36,7 +36,7 @@ _Figure 1. Protoboard prior to soldering each component of the series circuit_
 
 ![IMG_2](https://github.com/user-attachments/assets/c5381902-4d1b-48f4-9cbb-fea6459e9180)
 
-_Figure 2. Evie soldering the resistors to the solder protoboard_
+_Figure 2. Soldering the resistors to the solder protoboard_
 
 Tests: Before soldering the circuit to the protoboard, we made sure the circuit was correct. After soldering, we used the DMM to measure the voltage drop across each resistor in the circuit after connecting it to the power supply.
 
