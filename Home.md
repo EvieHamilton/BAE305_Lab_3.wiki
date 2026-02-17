@@ -46,19 +46,19 @@ Assembly:
 
 _Figure 3. The parallel circuit on a regular prototyping breadboard_
 
+![IMG_4](https://github.com/user-attachments/assets/6e12440c-72ae-44d5-aa67-650db905ffe1)
+
+_Figure 4. Caption goes here_
+
+![IMG_5](https://github.com/user-attachments/assets/df60afa1-f188-4e5b-8876-31d3dabba20d)
+
+_Figure 5. Caption goes here_ 
+
 Tests:
 
 Task: Verifying Kirchhoff's Voltage Law
 
 Assembly:
-
-![IMG_5](https://github.com/user-attachments/assets/6e12440c-72ae-44d5-aa67-650db905ffe1)
-
-_Figure 5. Caption goes here_
-
-![IMG_4](https://github.com/user-attachments/assets/df60afa1-f188-4e5b-8876-31d3dabba20d)
-
-_Figure 4. Caption goes here_ 
 
 Tests: 
 
