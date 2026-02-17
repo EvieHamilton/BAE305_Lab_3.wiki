@@ -26,7 +26,7 @@ Multiple resistors: 1 kΩ, 2.2 kΩ, 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ
 
 Task: Learn soldering techniques by building simple soldered circuit
 
-Assembly: We first put together the circuit, then once we checked its validity, we took turns using the soldering each component to the breadboard. We wore the proper PPE and made sure to be cautious as to not burn ourselves or any other materials.
+Assembly: We used the DMM to verify the resistor values. We first put together the circuit, then once we checked its validity, we took turns using the soldering each component to the breadboard. We wore the proper PPE and made sure to be cautious as to not burn ourselves or any other materials. Then, we set the DC Power Supply to 10VDC and connected it to the circuit. 
 
 ![IMG_1](https://github.com/user-attachments/assets/fec64da6-a210-4052-b2db-ad8acefc919a)
 
@@ -36,11 +36,11 @@ _Figure 1. Protoboard prior to soldering each component of the series circuit_
 
 _Figure 2. Evie soldering the resistors to the solder protoboard_
 
-Tests: Before soldering the circuit to the protoboard, we made sure the circuit was correct. This helped us avoid any irreversible mistakes with the soldering kit.
+Tests: Before soldering the circuit to the protoboard, we made sure the circuit was correct. After soldering, we used the DMM to measure the voltage drop across each resistor in the circuit after connecting it to the power supply.
 
 Task: Verifying Kirchhoff's Current Law
 
-Assembly:
+Assembly: We used the DMM to verify the resistor values. Then, we used a regular prototyping breadboard to create the circuit depicted in the lab report. We then connected the circuit to the power supply, with the voltage set to 12V.
 
 ![IMG_3](https://github.com/user-attachments/assets/a89e5bfd-0509-40b6-a1a1-2cc2e6af74fb)
 
@@ -54,23 +54,23 @@ _Figure 4. Caption goes here_
 
 _Figure 5. Caption goes here_ 
 
-Tests:
+Tests: We measured and recorded the currents through all of the resistors in the circuit. We then compared it to the expected values gained from using Kirchoff's Current Law.
 
 Task: Verifying Kirchhoff's Voltage Law
 
-Assembly:
+Assembly: We had the same setup as the previous task; the circuit was identical for this part of the lab. 
 
-Tests: 
+Tests: We measured and recorded the voltage values across each of the resistors in the circuit. Then, we calculated the expected voltage drop for each resistor using Ohm's law, and recorded those values also. We then compared the measured values and calculated values to determine if they were in agreement with Kirchoff's Voltage Law.
 
 Task: Verify Thevenin and Norton Theorems 
 
-Assembly: 
+Assembly: We once again had the same setup as the previous tasks, however this time we removed one of the resistors (the fifth resistor, R5). After measuring the voltage across R4, we then replaced the DCPS leads and replaced them with a wire joining R1 to R3 and R4. 
 
 ![IMG_6](https://github.com/user-attachments/assets/da92b149-afa5-4706-b28d-f86818750b62)
 
 _Figure 6. Caption goes here_
 
-Tests: 
+Tests: We measured the voltage across R4, which allowed us to measure the Norton Current. Then, after disconnecting the circuit from the power supply, we measured the equivalent resistance in the now passive circuit. We then calculated values for Thevenin Voltage, the Norton Current, and the equivalent resistance to compare to the measured values we recorded. This allowed us to verify the validity of Thevenin and Norton Theorems. 
 
 
 # Results
