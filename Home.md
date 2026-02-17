@@ -52,23 +52,23 @@ Task: Verifying Kirchhoff's Voltage Law
 
 Assembly:
 
-![IMG_4](https://github.com/user-attachments/assets/da92b149-afa5-4706-b28d-f86818750b62)
-
-_Figure 4. Caption goes here_
-
 ![IMG_5](https://github.com/user-attachments/assets/6e12440c-72ae-44d5-aa67-650db905ffe1)
 
 _Figure 5. Caption goes here_
 
-![IMG_6](https://github.com/user-attachments/assets/df60afa1-f188-4e5b-8876-31d3dabba20d)
+![IMG_4](https://github.com/user-attachments/assets/df60afa1-f188-4e5b-8876-31d3dabba20d)
 
-_Figure 6. Caption goes here_ 
+_Figure 4. Caption goes here_ 
 
 Tests: 
 
 Task: Verify Thevenin and Norton Theorems 
 
 Assembly: 
+
+![IMG_6](https://github.com/user-attachments/assets/da92b149-afa5-4706-b28d-f86818750b62)
+
+_Figure 6. Caption goes here_
 
 Tests: 
 
