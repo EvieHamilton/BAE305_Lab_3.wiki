@@ -70,7 +70,7 @@ Assembly: We once again had the same setup as the previous tasks, however this t
 
 ![IMG_6](https://github.com/user-attachments/assets/da92b149-afa5-4706-b28d-f86818750b62)
 
-_Figure 6. Caption goes here_
+_Figure 6. Using the DMM to measure the equivalent resistance in the passive circuit_
 
 Tests: We measured the voltage across R4, which allowed us to measure the Norton Current. Then, after disconnecting the circuit from the power supply, we measured the equivalent resistance in the now passive circuit. We then calculated values for Thevenin Voltage, the Norton Current, and the equivalent resistance to compare to the measured values we recorded. This allowed us to verify the validity of Thevenin and Norton Theorems. 
 
