@@ -1,3 +1,5 @@
+# Laboratory Report for Lab 3 of BAE305 Spring 2026
+
 # Lab 3 – For Good Measure: Basic Circuits
 
 By: Evie Hamilton and Cami Morgan
