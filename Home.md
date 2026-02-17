@@ -44,7 +44,7 @@ Assembly:
 
 ![IMG_3](https://github.com/user-attachments/assets/a89e5bfd-0509-40b6-a1a1-2cc2e6af74fb)
 
-_Figure 3. Caption goes here_
+_Figure 3. The parallel circuit on a regular prototyping breadboard_
 
 Tests:
 
